@@ -1,6 +1,6 @@
 # Awlawiya_malsabaan | Software Engineering Practices for AI Systems
 **Name:** Mohammad Alsabaan
-**email:** mo.alsabaan@cckp.sa
+**email:** malsabaan@gmail.com
 
 **Project Scope:** 
 Build one small production-style model service. 
