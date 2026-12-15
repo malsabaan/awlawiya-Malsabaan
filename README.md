@@ -80,7 +80,6 @@ Packages Python 3.12-slim, dependencies, structural scripts, and the dynamic JSO
 Employs non-privileged systems (USER 10001) to protect server resources in runtime environments.
 
 -----
- README.md الخاص بمشروعك (باللغتين العربية والانجليزية) لتوضيح الغرض منه وكيفية تشغيله واختباره بالكامل:
 
 #  Priority Classifier Service 
 
@@ -140,3 +139,7 @@ ruff format --check app tests scripts
 pytest
 
 ----
+
+This project was completed for the Software Engineering Practices for AI Systems workshop (project Awlawiya), delivered by SDAIA Academy as a three-day program. Session: December 2026. Training-program reference: 
+
+@ **https://github.com/SDAIAAcademy** 
